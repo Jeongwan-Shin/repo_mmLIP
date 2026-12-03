@@ -1,0 +1,221 @@
+{
+  "sample": {
+    "key": "E01_S08_A09:0-296:Front Lunge",
+    "action": "Front Lunge",
+    "frames": [
+      0,
+      33,
+      66,
+      99,
+      132,
+      164,
+      197,
+      230,
+      263,
+      296
+    ],
+    "sentence": "The person is performing a Front lunge with the left leg forward."
+  },
+  "texts": [
+    {
+      "action": "Front Lunge",
+      "sentences": [
+        "The person is performing a Front lunge with the left leg forward.",
+        "A Front lunge is being done by stepping out with the left leg.",
+        "The person steps into a Front lunge using the left leg.",
+        "While doing a Front lunge, the left leg is in front.",
+        "The person is in a Front lunge position with the left leg leading."
+      ]
+    },
+    {
+      "action": "Single upper-limb lateral extension",
+      "sentences": [
+        "The person is performing a Single upper-limb lateral extension with the left arm.",
+        "A Single upper-limb lateral extension is done by raising the left arm to the side.",
+        "The person holds a Single upper-limb lateral extension using the left arm.",
+        "With the left arm extended outward, a Single upper-limb lateral extension is shown.",
+        "A Single upper-limb lateral extension is being demonstrated with the left arm outstretched."
+      ]
+    },
+    {
+      "action": "One Arm Forward",
+      "sentences": [
+        "The person is doing a Single hand forward raise with the left arm.",
+        "A Single hand forward raise is performed by lifting the left arm straight ahead.",
+        "The person raises the left arm forward in a Single hand forward raise.",
+        "With the left arm extended in front, the person does a Single hand forward raise.",
+        "A Single hand forward raise is shown as the person lifts the left arm forward."
+      ]
+    },
+    {
+      "action": "Kicking",
+      "sentences": [
+        "The person is performing Kicking with the right leg.",
+        "A subject is doing Kicking using the right leg.",
+        "Kicking is being executed by the person with the right leg.",
+        "The person demonstrates Kicking by moving the right leg.",
+        "While Kicking, the person uses the right leg."
+      ]
+    },
+    {
+      "action": "Picking up things",
+      "sentences": [
+        "The person is picking up things using the right arm and both legs.",
+        "While picking up things, the person uses the right arm and both legs.",
+        "The person performs picking up things with the right arm and both legs involved.",
+        "Picking up things is done by the person with the right arm and both legs active.",
+        "The person is engaged in picking up things, using the right arm and both legs."
+      ]
+    },
+    {
+      "action": "Chest Expansion (Horizontal)",
+      "sentences": [
+        "The person is performing a Chest expansion(horizontal) with both arms extended outward.",
+        "A Chest expansion(horizontal) is being done as the person stretches both arms to the sides.",
+        "The person spreads both arms wide for a Chest expansion(horizontal).",
+        "With both arms moving outward, the person is doing a Chest expansion(horizontal).",
+        "The person holds a Chest expansion(horizontal) by opening both arms horizontally."
+      ]
+    },
+    {
+      "action": "Single-hand lateral raise",
+      "sentences": [
+        "The person is performing a Single-hand lateral raise with the left arm.",
+        "A Single-hand lateral raise is being done by lifting the left arm to the side.",
+        "The person raises the left arm outward in a Single-hand lateral raise.",
+        "With the left arm extended sideways, the person does a Single-hand lateral raise.",
+        "A Single-hand lateral raise is executed by the person using the left arm."
+      ]
+    },
+    {
+      "action": "Side lunge",
+      "sentences": [
+        "The person is performing a Side lunge with both arms involved.",
+        "A Side lunge is being done as the person uses both arms and the right leg.",
+        "The person engages both arms and the right leg while doing a Side lunge.",
+        "While in a Side lunge, the person is moving both arms and the right leg.",
+        "The person does a Side lunge, involving both arms and the right leg."
+      ]
+    },
+    {
+      "action": "Twist",
+      "sentences": [
+        "The person is performing a Twist with the body turned to one side.",
+        "A Twist is being done as the person rotates the torso.",
+        "The person holds a Twist position by turning the upper body.",
+        "While standing, the person executes a Twist movement.",
+        "The person is in a Twist, rotating the body at the waist."
+      ]
+    },
+    {
+      "action": "Chest Expansion (Vertical)",
+      "sentences": [
+        "The person is performing a Chest expansion(vertical) with both arms involved.",
+        "A Chest expansion(vertical) is being done as the person uses both arms.",
+        "The person uses both arms to do a Chest expansion(vertical).",
+        "With both arms active, the person is executing a Chest expansion(vertical).",
+        "The person is engaged in a Chest expansion(vertical) using both arms."
+      ]
+    },
+    {
+      "action": "Jumping Up",
+      "sentences": [
+        "The person is Jumping up with all limbs involved.",
+        "A subject is Jumping up, using both arms and both legs.",
+        "Jumping up, the person moves both arms and both legs.",
+        "The person performs Jumping up, engaging all four limbs.",
+        "While Jumping up, the person's arms and legs are active."
+      ]
+    },
+    {
+      "action": "Throwing",
+      "sentences": [
+        "The person is Throwing with the left arm and right leg involved.",
+        "A subject is performing Throwing using the left arm and right leg.",
+        "Throwing is being done by the person with movement in the left arm and right leg.",
+        "The person engages in Throwing, utilizing the left arm and right leg.",
+        "While Throwing, the person moves the left arm and right leg."
+      ]
+    },
+    {
+      "action": "Squat",
+      "sentences": [
+        "The person is doing a Squat with both legs bent.",
+        "A Squat is being performed by the person using both legs.",
+        "The person lowers the body into a Squat position with the legs.",
+        "While bending both legs, the person is holding a Squat.",
+        "The person is in a Squat, keeping both legs engaged."
+      ]
+    },
+    {
+      "action": "Side Kick",
+      "sentences": [
+        "The person is holding a Side Kick with the right leg extended to the side.",
+        "A Side Kick is being performed as the right leg is lifted outward.",
+        "The person maintains a Side Kick position with the right leg stretched to the side.",
+        "With the right leg out, the person is in a Side Kick stance.",
+        "A Side Kick is held by the person with the right leg extended sideways."
+      ]
+    },
+    {
+      "action": "Front Kick",
+      "sentences": [
+        "The person is performing a Front Kick with the right leg lifted forward.",
+        "A Front Kick is being executed as the right leg extends ahead.",
+        "The person holds a Front Kick position using the right leg.",
+        "With the right leg raised, the person is in a Front Kick stance.",
+        "A Front Kick is shown by the person lifting the right leg forward."
+      ]
+    },
+    {
+      "action": "Knee Up",
+      "sentences": [
+        "The person is holding a Knee Up with the right leg lifted.",
+        "A Knee Up is performed as the person raises the right leg.",
+        "The person maintains a Knee Up by keeping the right leg up.",
+        "Standing in a Knee Up, the right leg is elevated.",
+        "The person is doing a Knee Up with the right leg raised."
+      ]
+    },
+    {
+      "action": "One Leg Stand",
+      "sentences": [
+        "The person is holding a One Leg Stand with the right leg raised.",
+        "A One Leg Stand is being performed as the person balances on one leg.",
+        "Standing in a One Leg Stand, the person lifts the right leg.",
+        "The person maintains a One Leg Stand by keeping the right leg off the ground.",
+        "Balancing on one leg, the person is doing a One Leg Stand."
+      ]
+    },
+    {
+      "action": "Walk",
+      "sentences": [
+        "The person is starting to Walk forward.",
+        "A subject is performing a Walk.",
+        "The person moves ahead in a Walk.",
+        "Walking, the person takes steps forward.",
+        "The person is engaged in a Walk."
+      ]
+    },
+    {
+      "action": "T-Pose",
+      "sentences": [
+        "The person is holding a T-Pose with arms extended out to the sides.",
+        "A T-Pose is being performed as the person stands with arms stretched wide.",
+        "The person maintains a T-Pose by keeping both arms at shoulder height.",
+        "Standing in a T-Pose, the person's arms are straight out horizontally.",
+        "The person adopts a T-Pose with both arms spread outward."
+      ]
+    },
+    {
+      "action": "Jogging",
+      "sentences": [
+        "The person is doing Jogging with both arms and legs in motion.",
+        "A subject is performing Jogging, moving all limbs rhythmically.",
+        "Jogging is being done as the person swings both arms and legs.",
+        "The person is engaged in Jogging, using both arms and legs actively.",
+        "While Jogging, the person moves both arms and both legs."
+      ]
+    }
+  ]
+}

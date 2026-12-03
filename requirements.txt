@@ -1,0 +1,5 @@
+torch>=2.1
+numpy
+tqdm
+transformers>=4.45
+huggingface_hub
